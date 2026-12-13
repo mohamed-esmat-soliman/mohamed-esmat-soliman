@@ -11,6 +11,12 @@ I started with C++ and object-oriented programming, and I am building on that wi
 - **Excel and data analysis** - cleaning data, formulas, XLOOKUP
 - **Adobe Animate** - frame-by-frame and tween animation, short video projects
 
+## Projects
+
+- [data-analysis-python](https://github.com/mohamed-esmat-soliman/data-analysis-python) - a pandas and matplotlib notebook that answers questions about a restaurant tips dataset
+- [cpp-library-system](https://github.com/mohamed-esmat-soliman/cpp-library-system) - a small library system in C++ with inheritance, exceptions and file storage
+- [todo-web-app](https://github.com/mohamed-esmat-soliman/todo-web-app) - a to-do list in plain HTML, CSS and JavaScript
+
 ## Working on now
 
 - Third-year coursework, mostly data and networks
