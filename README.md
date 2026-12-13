@@ -11,7 +11,9 @@ I started with C++ and object-oriented programming, and I am building on that wi
 - **Excel and data analysis** - cleaning data, formulas, XLOOKUP
 - **Adobe Animate** - frame-by-frame and tween animation, short video projects
 
-## Projects
+## Practice projects
+
+Starter projects built with help while learning, not original work:
 
 - [data-analysis-python](https://github.com/mohamed-esmat-soliman/data-analysis-python) - a pandas and matplotlib notebook that answers questions about a restaurant tips dataset
 - [cpp-library-system](https://github.com/mohamed-esmat-soliman/cpp-library-system) - a small library system in C++ with inheritance, exceptions and file storage
@@ -22,12 +24,6 @@ I started with C++ and object-oriented programming, and I am building on that wi
 - Third-year coursework, mostly data and networks
 - A data-analysis course outside university
 - Small practice projects in Python, C++ and web
-
-## Certificates
-
-- Artificial Intelligence Course - British University in Egypt (2026)
-- Artificial Intelligence Course - Hayah Karima Foundation (2026)
-- HP LIFE - Business Email, Selling Online, AI (2025)
 
 ## Elsewhere
 
